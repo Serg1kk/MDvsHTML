@@ -1,0 +1,5 @@
+{
+  "name": "MD vs HTML",
+  "description": "A professional tool to convert Markdown to formatted HTML for Google Docs, and Rich Text to Markdown using Gemini AI.",
+  "requestFramePermissions": []
+}
